@@ -16,7 +16,8 @@ _@return_ (array) success => Boolean, name => name of the current user if true
 ### public static method getDBDatas (_string_ $sqlQuery, _array_ $params = [])
 
 To get Data from the dataBase.
-Example : $sqlQuery = 'SELECT name FROM picture WHERE surname = ?'; $params = ['toto'];
+Example : 
+`$sqlQuery = 'SELECT name FROM picture WHERE surname = ?'; $params = ['toto'];`
 
 _@return_ instance of Mysql
 
@@ -38,18 +39,21 @@ Send the result as Object
 ### public static method setDBDatas(_string_ $table, _string_ $conditions, _array_ $params = [])
 
 To set Data into dataBase.
-Example : $table = "picture"; $conditions = '(name, surname) VALUES (?,?)'; $params = ['toto', 'titi'];
+Example : 
+`$table = "picture"; $conditions = '(name, surname) VALUES (?,?)'; $params = ['toto', 'titi'];`
 
 _@return_ (integer) insert_ID OR (Boolean) false 
 
 ### public static method unsetDBDatas(_string_ $table, _string_ $conditions, _array_ $params = [])
 
 To unset Data in Database
-Example : $table = "picture"; $conditions = 'name = ? AND surname = ?'; $params = ['toto', 'titi'];
+Example : 
+`$table = "picture"; $conditions = 'name = ? AND surname = ?'; $params = ['toto', 'titi'];`
 _@return_ (Boolean) true OR false
 
 ### public static method updateDBDatas(_string_ $table, _string_ $conditions, _array_ $params = [])
 
 To update Data in Database
-Example : $table = "picture"; $conditions = 'name = ? AND surname = ? WHERE id = ?'; $params = ['toto', 'titi', 2];
+Example : 
+`$table = "picture"; $conditions = 'name = ? AND surname = ? WHERE id = ?'; $params = ['toto', 'titi', 2];`
 _@return_ (Boolean) true OR false
