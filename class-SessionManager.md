@@ -12,25 +12,25 @@ _use bin\models\mysql\SessionManager_
 
 Get the CSRF token stock in user session.<br>
 <br>
-@return the current token.<br>
+_@return_ the current token.<br>
 
 ### public static array getSession()
 
 Get the current session of the user<br>
 <br>
-@return array contain all the session information<br>
+_@return_ array contain all the session information<br>
 
 ### public static void setCSRFToken(_string_ $token)
 
-@param string $token, the CSRF token<br>
+_@param_ string $token, the CSRF token<br>
 <br>
 Set the CSRF token to the users session<br>
 
 ### public static void setSession(_string_ $APIToken, _string_ $roles = "", _int_ $id)
 
-@param string $APIToken, API secret key (the user mustn't show the token)<br>
-@param string $role, The authorisation of the user (optionnal)<br>
-@param int $id, the users ID<br>
+_@param_ string $APIToken, API secret key (the user mustn't show the token)<br>
+_@param_ string $role, The authorisation of the user (optionnal)<br>
+_@param_ int $id, the users ID<br>
 <br>
 Set the users session<br>
 
