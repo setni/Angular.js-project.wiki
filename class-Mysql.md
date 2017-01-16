@@ -28,19 +28,19 @@ Example : <br>
 <br>
 _@return_ instance of Mysql<br>
 
-### public static array toArray()
+### getDBDatas -> public static array toArray()
 
 Send the result as simple array<br>
 <br>
 _@return_ success => Boolean, result => dataSet if success is true, session => session if success is true<br>
 
-### public static array toArrayAssoc()
+### getDBDatas -> public static array toArrayAssoc()
 
 Send the result as associative array<br>
 <br>
 _@return_ success => Boolean, result => dataSet if success is true, session => session if success is true<br>
 
-### public static array toObject()
+### getDBDatas -> public static array toObject()
 
 Send the result as Object<br>
 @return success => Boolean, result => (stdClass) dataSet if success is true, session => session if success is true<br>
