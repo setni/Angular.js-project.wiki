@@ -1,11 +1,11 @@
 # API Documentation
 
 ## static class SessionManager
-bin\models\
+namespace
 <br>
 bin\models\mysql\
 <br><br>
-_use bin\models\mysql\SessionManager_
+use bin\models\mysql\SessionManager
 
 
 ***
