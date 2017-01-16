@@ -44,7 +44,7 @@ To set Data into dataBase.<br>
 Example : <br>
 `$table = "picture"; $conditions = '(name, surname) VALUES (?,?)'; $params = ['toto', 'titi'];`<br>
 
-_@return_ insert_ID OR (Boolean) false <br>
+_@return_ insert_ID OR 0 <br>
 
 ### public static boolean unsetDBDatas(_string_ $table, _string_ $conditions, _array_ $params = [])
 
