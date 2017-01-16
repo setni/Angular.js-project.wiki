@@ -1,11 +1,11 @@
 # API Documentation
 
 ## static class Mysql
-bin\models\
+namespace
 <br>
 bin\models\mysql\
 <br><br>
-_use bin\models\mysql\Mysql_
+use bin\models\mysql\Mysql
 
 
 ***
