@@ -10,11 +10,6 @@ use bin\models\mysql\Mysql
 
 ***
 
-### public static void setUser(_Boolean_ $bool)
-
-_@param_ string $bool, True to disable the request security (set to false by default) <br>
-<br>
-Set to true to disable the check of valid user security. Helpfull to add an user management.
 
 ### public static array getCurrentUser()
 
@@ -62,6 +57,11 @@ Example : <br>
 <br>
 _@return_ insert_ID OR 0 <br>
 
+### public static void setUser(_Boolean_ $bool)
+
+_@param_ string $bool, True to disable the request security (set to false by default) <br>
+<br>
+Set to true to disable the check of valid user security. Helpfull to add an user management.<br>
 ### public static boolean unsetDBDatas(_string_ $table, _string_ $conditions, _array_ $params = [])
 
 _@param_ string $table, the table used <br>
