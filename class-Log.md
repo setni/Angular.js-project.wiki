@@ -17,7 +17,7 @@ _@param_ array $context, the parameters for the prepare message<br>
 <br>
 Log a message in the log file in tmp/logs/error.log <br>
 Example : <br>
-` Log::error("Controller exception : No controller {class} not found", ['class' => 'myclass']);`<br>
+` Log::error("Controller exception : No controller {class} found", ['class' => 'myclass']);`<br>
 <br>
 _@return_ full prepare message<br>
 ###public static string debug (_string_ $message, _array_ $context = [])
