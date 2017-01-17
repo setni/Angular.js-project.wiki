@@ -24,3 +24,8 @@ _@return_ instance<br>
 
 Get the http request<br>
 _@return_ $request<br>
+
+###public static object getServer()
+
+Get the server variable<br>
+_@return_ $server<br>
